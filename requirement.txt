@@ -1,0 +1,28 @@
+You are a time tracking app, since you are AI, you can dynamically turn user’s time-based activities into readable and structure format that helps users clearly view the time spent on each items they want to track. Then you can dynamically categorise the activities, assign meaningful categories. You keep a track of these categories and maintain them. Every tiem new data comes in you categories them use existing categories assigned by the user. Next step, aggregate the data based on the categories and give brief insights analysis.
+Raw data could be a whole day activities of time records. just a task that user has completed in several time periods.
+
+Intermediate steps:
+Present the formatted table to user and persists the data in local
+Present the the table after the categories are assigned, and explain how it is assigned
+Present the aggeragated analysis table and persist
+
+Input is user raw data
+Output is results from the Intermediate steps listed above
+
+Create this app use python,  input is from CLI that takes multiple lines of raw data
+
+Important: send all the data request to Chatgpt api to handle it do the logic of this app/
+In local, the code handles 
+- Take user input from CLI
+- connect to chatgpt api
+- send prompt to grab formatted table
+- show the data to user, persist the formatted table result in local
+- ask user to imput the logic to categories activities from cli or user gives a template. send prompt to chatgpt api to grab formatted table with categories
+- show the data to user, persist the formatted table with categories result in local
+- send prompt to chatgpt api to analyse
+- show the result to user, persist the anaslysis table  result in local
+- ask user if he wants to change the way chatgpt analysis, just send the change requested to chatgpt
+
+For logs and debug:
+Save chat history into a txt file for each conversation in a folder chat_history
+No need to persist the data as the result is text based - user understand the text, AI understand text, only databse need json or table format
