@@ -1,0 +1,44 @@
+Here's the updated table with the "Category" column added:
+
+```markdown
+| Time/Duration  | Activity            | Description                                       | Category                  |
+|----------------|---------------------|---------------------------------------------------|---------------------------|
+| 9:20 - 10:20   | 吃早饭              | Breakfast                                         | 感官满足                  |
+| 10:20 - 11:00  | 整理思路计划日子    | Planning and organizing                           | 关注自己的问题             |
+| 11:00 - 12:00  | 工作                | Focus on new issues                               | 关注别人的问题             |
+| 12:00          | 下班                | Off work                                          | 自己分类 - 休息            |
+| 12:15 - 12:45  | 看手机/a            | Check phone and break                             | 超能力                     |
+| 12:45 - 1:00   | 切吃饭              | Prepare food                                      | 感官满足                  |
+| 1:00 - 2:30    | aws 学习           | AWS learning                                      | 解决自己的问题             |
+| 2:30 - 3:25    | 休息😴洗澡          | Rest and shower                                   | 感官满足                  |
+| 3:25 - 4:00    | 上班                | Start work                                        | 关注别人的问题             |
+| 4:00 - 5:00    | align               | Alignment meeting                                 | 关注别人的问题             |
+| 5:00 - 6:00    | 娱乐小孩            | Entertain kids                                    | 关注自己的旧问题           |
+| 6:00 - 6:50    | 哄睡失败收拾卫生    | Attempt to put kids to sleep and clean up         | 关注自旧问题               |
+```
+
+### Categorization Logic and Reasoning:
+
+1. **感官满足 (Sensory Satisfaction):**
+   - "吃早饭" (Breakfast) and "切吃饭" (Prepare food) are categorized under sensory satisfaction as they involve eating and food preparation.
+   - "休息😴洗澡" (Rest and shower) is categorized here because resting and showering tend to satisfy sensory needs.
+
+2. **关注自己的问题 (Focus on Own Issues):**
+   - "整理思路计划日子" (Planning and organizing) involves organizing personal tasks, which aligns with focusing on one's own issues.
+
+3. **关注别人的问题 (Focus on Others' Issues):**
+   - "工作" (Work), "上班" (Start work), and "align" (Alignment meeting) are activities that typically involve addressing issues or tasks related to others, such as colleagues or clients.
+
+4. **超能力 (Superpower):**
+   - "看手机/a" (Check phone and break) is categorized as "超能力" because it involves using a mobile device, which can be seen as an extension of one's abilities.
+
+5. **解决自己的问题 (Solve Own Issues):**
+   - "aws 学习" (AWS learning) is a learning activity aimed at self-improvement, thus categorized under solving one's own issues.
+
+6. **关注自己的旧问题 (Focus on Own Old Issues):**
+   - "娱乐小孩" (Entertain kids) and "哄睡失败收拾卫生" (Attempt to put kids to sleep and clean up) involve activities tied to personal responsibilities, aligning with focusing on one's old issues.
+
+7. **自己分类 (Self-Categorized):**
+   - "下班" (Off work) didn't fit neatly into the given categories. It was self-categorized as a form of rest or transition between work and personal time.
+
+By following the logic provided, each time-tracking entry was assigned to a relevant category, ensuring a clear understanding of the activities and their purposes.

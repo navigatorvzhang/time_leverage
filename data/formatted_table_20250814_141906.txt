@@ -1,0 +1,20 @@
+Here is the structured table in markdown format:
+
+```markdown
+| Time/Duration  | Activity            | Description                                       |
+|----------------|---------------------|---------------------------------------------------|
+| 9:20 - 10:20   | 吃早饭              | Breakfast                                         |
+| 10:20 - 11:00  | 整理思路计划日子    | Planning and organizing                           |
+| 11:00 - 12:00  | 工作                | Focus on new issues                               |
+| 12:00          | 下班                | Off work                                          |
+| 12:15 - 12:45  | 看手机/a            | Check phone and break                             |
+| 12:45 - 1:00   | 切吃饭              | Prepare food                                      |
+| 1:00 - 2:30    | aws 学习           | AWS learning                                      |
+| 2:30 - 3:25    | 休息😴洗澡          | Rest and shower                                   |
+| 3:25 - 4:00    | 上班                | Start work                                        |
+| 4:00 - 5:00    | align               | Alignment meeting                                 |
+| 5:00 - 6:00    | 娱乐小孩            | Entertain kids                                    |
+| 6:00 - 6:50    | 哄睡失败收拾卫生    | Attempt to put kids to sleep and clean up         |
+```
+
+This format provides a clear and organized view of the time data.

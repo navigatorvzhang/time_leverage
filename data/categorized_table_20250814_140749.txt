@@ -1,0 +1,40 @@
+To categorize the activities based on the provided template logic, we need to map each activity to one of the categories given. Here's the updated table with a "Category" column added:
+
+```markdown
+| Time/Duration   | Activity         | Description | Category         |
+|-----------------|------------------|-------------|------------------|
+| 8:00 - 9:00     | 自我问题关注     | -           | 关注别人的问题   |
+| 9:00 - 11:30    | 关注新问题       | -           | 关注别人的问题   |
+| 11:30 - 12:20   | 工作             | -           | 关注别人的问题   |
+| 12:20 - 1:30    | 午饭             | -           | 财产日常         |
+| 1:30 - 2:00     | 娱乐             | -           | 感官物质满足     |
+| 2:00 - 4:30     | 工作             | -           | 关注别人的问题   |
+```
+
+### Categorization Logic and Reasoning:
+
+1. **自我问题关注 (8:00 - 9:00)**:
+   - **Category**: 关注别人的问题
+   - **Reasoning**: The activity involves focusing on problems, which aligns with the category "关注别人的问题" as it involves cognitive effort or attention to issues.
+
+2. **关注新问题 (9:00 - 11:30)**:
+   - **Category**: 关注别人的问题
+   - **Reasoning**: Similar to the above, this activity involves attention to new issues or challenges, fitting the category that involves problem-solving or cognitive focus.
+
+3. **工作 (11:30 - 12:20)**:
+   - **Category**: 关注别人的问题
+   - **Reasoning**: The template associates "工作" with "关注别人的问题," likely because work involves addressing tasks or issues that require cognitive focus.
+
+4. **午饭 (12:20 - 1:30)**:
+   - **Category**: 财产日常
+   - **Reasoning**: Eating and daily routines are categorized under "财产日常," reflecting routine maintenance of personal well-being and resources.
+
+5. **娱乐 (1:30 - 2:00)**:
+   - **Category**: 感官物质满足
+   - **Reasoning**: Entertainment is classified under "感官物质满足," indicating activities that provide sensory or material satisfaction and relaxation.
+
+6. **工作 (2:00 - 4:30)**:
+   - **Category**: 关注别人的问题
+   - **Reasoning**: As before, work is categorized as "关注别人的问题" due to its focus on solving problems or addressing tasks.
+
+This categorization approach uses the logic from the provided template to determine the most suitable category based on the nature of each activity.

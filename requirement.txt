@@ -16,11 +16,11 @@ In local, the code handles
 - Take user input from CLI
 - connect to chatgpt api
 - send prompt to grab formatted table
-- show the data to user, persist the formatted table result in local
+- show the data to user, persist the formatted table result in local in txt
 - ask user to imput the logic to categories activities from cli or user gives a template. send prompt to chatgpt api to grab formatted table with categories
-- show the data to user, persist the formatted table with categories result in local
+- show the data to user, persist the formatted table with categories result in txt
 - send prompt to chatgpt api to analyse
-- show the result to user, persist the anaslysis table  result in local
+- show the result to user, persist the anaslysis table  result in txt
 - ask user if he wants to change the way chatgpt analysis, just send the change requested to chatgpt
 
 For logs and debug:
